@@ -8,8 +8,8 @@ package train;
  * @author Philippe Tanguy <philippe.tanguy@imt-atlantique.fr>
  */
 public class Section extends Element {
-	private Boolean isOccupied = false ;
-	
+	private Boolean isOccupied = false;
+
 	public Section(String name) {
 		super(name);
 	}
@@ -18,11 +18,13 @@ public class Section extends Element {
 		return isOccupied;
 	}
 
-	public void setIsOccupied(){
-		if (getIsOccupied())
-			this.isOccupied = false;
-		else 
-			this.isOccupied = true;
+	public void empty() {
+		this.isOccupied = false;
+
 	}
 
+	public void occupy() {
+		this.isOccupied = true;
+
+	}
 }
